@@ -60,7 +60,7 @@ def main() -> None:
     for update in graph.stream(
         {"text": "请问如何修改收货地址？", "history": []},
         config=general,
-        stream_mode="updates",
+        stream_mode="debug",
     ):
         print(update)
     print("普通工单的最终状态", graph.get_state(general).values)
