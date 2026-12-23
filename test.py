@@ -13,3 +13,6 @@ print("完整参数模型 (.args_schema):", lookup_order.args_schema)
 # 4. 查看真正暴露给大模型（LLM）的参数 Schema（会发现 InjectedToolCallId 已被自动隐藏！）
 llm_schema = lookup_order.get_input_schema().model_json_schema()
 print("暴露给 LLM 的 JSON Schema:\n", json.dumps(llm_schema, indent=2, ensure_ascii=False))
+
+a = [1,2]
+print( 1 in a)

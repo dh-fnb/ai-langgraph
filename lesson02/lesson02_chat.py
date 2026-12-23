@@ -18,3 +18,4 @@ app = graph.compile()
 result = app.invoke({"messages": [HumanMessage(content="谢谢！")]})
 for message in result["messages"]:
     print(message.type, message.content)
+print(result)

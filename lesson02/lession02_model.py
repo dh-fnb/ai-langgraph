@@ -22,6 +22,6 @@ graph.add_edge(START, "chatbot")
 graph.add_edge("chatbot", END)
 app = graph.compile()
 
-result = app.invoke({"messages": [HumanMessage(content="今天天气如何")]})
+result = app.invoke({"messages": [HumanMessage(content="上海12月22今天天气如何")]})
 for message in result["messages"]:
     print(message.type, message.content)
